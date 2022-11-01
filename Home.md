@@ -8,4 +8,4 @@ Welcome to the team2-banifli wiki!
 - Quote of the day
 - Joke of the day
 # Umsetzung
-Mithilfe von API’s und Nutzerdaten erleichtert der Bot dem Nutzer den Alltag. 
+Mithilfe von API’s und Nutzerdaten erleichtert der Bot dem Nutzer den Alltag im Studium. 
