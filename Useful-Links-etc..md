@@ -1,1 +1,1 @@
-- [https://www.w3schools.com/python/python_regex.asp](W3Schools Python RegEx) Variabeln für Entities Zerlegung. 
+- [Python RegEx ](https://www.w3schools.com/python/python_regex.asp) Variabeln für Entities Zerlegung. 
