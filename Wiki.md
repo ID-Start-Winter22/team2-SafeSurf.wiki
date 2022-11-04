@@ -1,1 +1,0 @@
-Official wiki for commands and standard chat messages for example "How is the Weather in Munich?"
