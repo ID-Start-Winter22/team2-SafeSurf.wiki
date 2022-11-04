@@ -12,6 +12,7 @@ Mithilfe von API’s und eingetragenen Nutzerdaten erleichtert der Bot dem Nutze
 
 
 # Sprint 0
+## Design
 ### **I. UserResearch**
 - [ ] User Research
 - [ ] Stakeholder Map und Übersicht über Interviewpartner:innen
@@ -24,3 +25,9 @@ Mithilfe von API’s und eingetragenen Nutzerdaten erleichtert der Bot dem Nutze
 - [ ] Entwickelt Namensideen (5-10) 
 ### **III.  Verhalten des Chatbots**
 - [ ] Erstellt ein Storyboard zu Eurem Thema
+## Informatik
+### **I. Implementieren**
+- [ ] Chatbot erstellen Vergleichbar mit einfacherChatbot nur für unser Thema
+### **II. Planen**
+- [ ] Planen der Implementierung 
+- [ ] Sameln von Issues, für die Arbeitsteilung im Team
