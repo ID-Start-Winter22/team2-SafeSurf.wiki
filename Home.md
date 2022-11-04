@@ -3,7 +3,7 @@ Welcome to the team2-banifli wiki!
 # Vorstellungen
 - [ ] Chatbot der Studenten hilft.
 - [ ] MVG Fahrplan
-- [X] Wettervorhersage
+- [X] Wettervorhersage (Aktuell bezogen auf eine Stadt, die in den Examples gelistet wird)
 - [ ] Vorlesungsplan
 - [ ] Quote of the day
 
