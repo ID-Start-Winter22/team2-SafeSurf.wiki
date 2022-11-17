@@ -1,1 +1,0 @@
-<img src="https://wiesty.de/images/uploads/banner.png" alt="Logo" width="100%" height="auto">
