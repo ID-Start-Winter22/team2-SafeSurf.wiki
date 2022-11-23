@@ -1,3 +1,12 @@
-<img src="https://wiesty.de/images/uploads/banner.png" alt="Banifli Banner" width="100%" height="auto">
+<img src="https://wiesty.de/images/uploads/banner.png" alt="Banifli Banner" width="50%" height="auto" class="jop-noMdConv">
 
+## \[Banifli\] Wiki
 
+Willkommen im Wiki!
+Alle Projektrelevanten Seiten sind hier unten gegliedert:
+
+| Beitragsname | Beschreibung |
+| --- | --- |
+| [Installation](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Installation) | Genaue Infos und Anleitung zur Erstinstallation |
+| [Starten](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Starten) | Hinweise zum Starten und Hosten des Chatbots |
+| [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Bekannte-Fehler) | Bekannte Fehler und Bugs bei der Nutzung |
