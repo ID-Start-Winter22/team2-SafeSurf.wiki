@@ -11,21 +11,3 @@
 | [Starten](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Starten) | Hinweise zum Starten und Hosten des Chatbots |
 | [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Bekannte-Fehler) | Bekannte Fehler und Bugs bei der Nutzung |
 | [Funktionen des Chatbots](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Funktionen-des-Chatbots) | Über die Funktionen des Chatbots |
-<table>
-<center>
-    <thead>
-        <tr>
-            <th align="left">Column1</th>
-            <th align="center">Column1</th>
-            <th align="right">Column1</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td align="left">Column1</td>
-            <td align="center">Column1</td>
-            <td align="right">Column1</td>
-        </tr>
-    </tbody>
-</center>
-</table>
