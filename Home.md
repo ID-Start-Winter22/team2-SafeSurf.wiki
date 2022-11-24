@@ -12,6 +12,7 @@
 | [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Bekannte-Fehler) | Bekannte Fehler und Bugs bei der Nutzung |
 | [Funktionen des Chatbots](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Funktionen-des-Chatbots) | Über die Funktionen des Chatbots |
 <table>
+<center>
     <thead>
         <tr>
             <th align="left">Column1</th>
@@ -26,4 +27,5 @@
             <td align="right">Column1</td>
         </tr>
     </tbody>
+</center>
 </table>
