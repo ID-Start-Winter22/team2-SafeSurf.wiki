@@ -4,7 +4,7 @@
 
 Willkommen im Wiki!
 Alle Projektrelevanten Seiten sind hier unten gegliedert:
-
+<center>
 | Beitragsname | Beschreibung |
 | --- | --- |
 | [Installation](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Installation) | Genaue Infos und Anleitung zur Erstinstallation |
