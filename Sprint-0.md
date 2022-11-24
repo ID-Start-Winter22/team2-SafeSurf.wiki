@@ -26,3 +26,9 @@ Nach der Ideen- und Konzeptplanung erstellten wir ein Storyboard und führten ei
 Ziel war es dadurch den Mehrwert für das Projekt zu Identifizieren und die Nutzererwartungen für das Projekt zu erfüllen.
 
 Das Storyboard inkl. User Research gibt es interaktiv auf dem [Miro Board](https://miro.com/app/board/uXjVPKMy1zU=/)
+
+## Design
+
+Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkennungswert, weshalb wir Logos entwarfen. Dadurch konnten wir neues Wissen, welches uns in GGT beigebracht wurde, anwenden und haben auch mithilfe von Künstlicher Intelligenz zusätzliche Logos erstellt.
+
+Die Logos kann man in unserem Cloud Folder ansehen. [Logo Beispiele](https://cloud.wiesty.de/index.php/s/LEp8x8ppzeR5Mr6)
