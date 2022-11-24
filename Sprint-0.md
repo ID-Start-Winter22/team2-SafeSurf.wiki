@@ -33,4 +33,5 @@ Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkenn
 
 Die Logos kann man in unserem Cloud Folder ansehen. [Logo Beispiele](https://cloud.wiesty.de/index.php/s/LEp8x8ppzeR5Mr6)
 
-Die weiteren Namen waren: Blexi, Planxify, Planter, Studenty Bot, Dastudi, Studibot, Zerplan
+Auch mussten wir uns einen Namen überlegen. Es wurde Banifli. Eine zusammensetzung unserer Spitznamen.
+Die weiteren Namen waren: Blexi, Plaxify, Planter, Studenty Bot, Dastudi, Studibot, Zerplan
