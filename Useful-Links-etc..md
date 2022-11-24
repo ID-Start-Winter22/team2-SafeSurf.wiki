@@ -1,2 +1,0 @@
-- [Python RegEx ](https://www.w3schools.com/python/python_regex.asp) Variabeln für Entities Zerlegung. 
-- für die nächsten Events: direct ical parser oder ical to json api -> normaler api call
