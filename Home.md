@@ -1,4 +1,4 @@
-<img src="https://wiesty.de/images/uploads/banner.png" alt="Banifli Banner" width="75%" height="auto">
+<img src="https://wiesty.de/images/uploads/banner.png" alt="Banifli Banner" width="70%" height="auto">
 
 ## \[Banifli\] Wiki
 
