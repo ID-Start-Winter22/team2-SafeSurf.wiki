@@ -6,6 +6,8 @@
 		- [Ideenfindung](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Sprint-0)
 		- [Funktionen des Chatbots](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Storyboard#Funktionen-des-Chatbots)
 		- [Storyboard & Research](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Sprint-0#storyboard--research)
+		- [Design](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Sprint-0#design)
+
 	- [Entwicklung des Prototypen](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Sprint-0)
 		- [Installation und Start](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Installation)
 
