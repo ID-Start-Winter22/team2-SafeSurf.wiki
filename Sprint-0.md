@@ -24,3 +24,5 @@ Um eine optimale Nutzererfahrung zu gewährleisten, werden dem Nutzer beim Start
 
 Nach der Ideen- und Konzeptplanung erstellten wir ein Storyboard und führten ein User Research durch.
 Ziel war es dadurch den Mehrwert für das Projekt zu Identifizieren und die Nutzererwartungen für das Projekt zu erfüllen.
+
+Das Storyboard inkl. User Research gibt es interaktiv auf dem [Miro Board](https://miro.com/app/board/uXjVPKMy1zU=/)
