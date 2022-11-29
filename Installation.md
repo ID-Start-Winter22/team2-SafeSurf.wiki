@@ -22,6 +22,7 @@
    ```
    conda activate rasaenv
    rasa train
+   rasa run --cors "*" --debug
    rasa run actions
    ```
 
@@ -29,7 +30,6 @@
    In einem zweiten Terminal
    ```
    python -m http.server
-   rasa shell 
    ```
    In einem Browser http://localhost:8000/
 
