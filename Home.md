@@ -1,4 +1,4 @@
-<img src="http://banifli.de/images/bannerneu-min.jpg" alt="Banifli Banner" width="100%" height="auto" class="jop-noMdConv">
+<img src="http://banifli.de/images/bannerneu.jpg" alt="Banifli Banner" width="100%" height="auto" class="jop-noMdConv">
 
 <h1 align="center">SafeSurf Chatbot</h3>
 
