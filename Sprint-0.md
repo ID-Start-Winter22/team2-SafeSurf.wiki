@@ -29,9 +29,10 @@ Das Storyboard inkl. User Research gibt es interaktiv auf dem [Miro Board](https
 
 ## Design
 
-Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkennungswert, weshalb wir Logos entwarfen. Zeitgleich konnte wir neues Wissen, welches uns in GGT beigebracht wurde, anwenden und haben auch mithilfe von Künstlicher Intelligenz zusätzliche Logos erstellt.
+Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkennungswert, weshalb wir Logos entwarfen. 
+Wenn man sich das Logo genauer ansieht, sieht man ein Schild, welches von einem Strahl umkreist wird. Das Schild soll den Wert der Sicherheit wiederspiegeln.
 
 Die Logos kann man in unserem Cloud Folder ansehen. [Logo Beispiele](https://cloud.wiesty.de/index.php/s/LEp8x8ppzeR5Mr6)
 
-Auch mussten wir uns einen Namen überlegen. Es wurde **Banifli**. Eine zusammensetzung unserer Spitznamen.
-Die weiteren Namen waren: Blexi, Plaxify, Planter, Studenty Bot, DaStudi, Studibot, Zerplan, HM Bot
+Auch mussten wir uns einen Namen überlegen. Es wurde **SafeSurf**. Eine Zusammensetzung aus "Sicher- Safe" und "Surf - Surfen im Internet". 
+Die weiteren Entwürfe waren: ScuriBot, Sectalk, Sysbot, Digisafe, Digiscuri, Digidroid, Digiguard, Scuriguard, Secdroid, Cyberia, Cyberdroid, Safedroid
