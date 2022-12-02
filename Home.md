@@ -1,6 +1,6 @@
-<img src="https://wiesty.de/images/uploads/banner.png" alt="Banifli Banner" width="100%" height="auto" class="jop-noMdConv">
+<img src="http://banifli.de/images/bannerneu-min.jpg" alt="Banifli Banner" width="100%" height="auto" class="jop-noMdConv">
 
-<h1 align="center">Banifli Chatbot</h3>
+<h1 align="center">SafeSurf Chatbot</h3>
 
 <h3 align="center">Willkommen im Wiki</h3>
 <h3 align="center">Alle Projektrelevanten Seiten sind hier unten gegliedert:</h3>
