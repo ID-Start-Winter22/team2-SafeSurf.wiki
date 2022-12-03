@@ -1,5 +1,5 @@
 ## Allgemein
-- [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Bekannte-Fehler)
+- [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Bekannte-Fehler)
 
 	## Sprint 0
 	- [Konzeptplanung](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-0#Konzeptplanung)
