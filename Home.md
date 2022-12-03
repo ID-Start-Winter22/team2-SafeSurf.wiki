@@ -8,6 +8,6 @@
 | Beitragsname | Beschreibung |
 | --- | --- |
 | [Installation](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Installation) | Genaue Infos und Anleitung zur Erstinstallation |
-| [Starten](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Starten) | Hinweise zum Starten und Hosten des Chatbots |
+| [Starten](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Installation) | Hinweise zum Starten und Hosten des Chatbots |
 | [Bekannte Fehler](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Bekannte-Fehler) | Bekannte Fehler und Bugs bei der Nutzung |
-| [Funktionen des Chatbots](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Funktionen-des-Chatbots) | Über die Funktionen des Chatbots |
+| [Funktionen des Chatbots](https://github.com/ID-Start-Winter22/team2-banifli/wiki/Sprint-0#funktionen-des-chatbots) | Über die Funktionen des Chatbots |
