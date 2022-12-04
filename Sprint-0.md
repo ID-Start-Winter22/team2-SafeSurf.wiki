@@ -1,7 +1,7 @@
 ## Konzeptplanung.
 
 Zunächst haben wir uns Zusammengesetzt um Probleme und Ideen zu sammeln. Wir studieren alle Informatik und Design, weshalb wir alle schon einmal die Situation hatten, Freunde oder Familie am Computer oder speziell im Internet zu helfen.
-Dabei ist uns Aufgefallen, das viele nicht genug Wissen für einen sicheren Umgang im Internet haben. Schwache Passwörter, keine Backups oder Virenscanner waren keine Seltenheit. 
+Dabei ist uns Aufgefallen, das viele nicht nicht aussreichend gut Informiert sind über einen sicheren Umgang im Internet. Schwache Passwörter, keine Backups oder Virenscanner waren keine Seltenheit. 
 
 Dabei kamen wir auf diese groben Oberpunkte sogenannte "Use-Cases":
 
