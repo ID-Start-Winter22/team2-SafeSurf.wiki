@@ -21,17 +21,13 @@ Dabei kamen wir auf diese groben Oberpunkte sogenannte "Use-Cases":
     - Programme
         - Prüfst du Programme und Treiber Regelmäßig auf Updates? (inkl. Virenscanner)
         - Nur zertifizierte Programme ausführen. (z.B wenn der Entwickler nicht zertifiziert ist kommt eine Meldung)
-    - Dateien
-        - Wie geht der User mit heruntergeladenen Dateien um?
-        - Werden diese auf Viren überprüft?
-        - Wie teilt der User Dateien für andere? - Speichergeräte z.B angreifbar 
     - Verbindung zum Internet
         - Nutzung eines VPNs in öffentliche WiFi Netzwerken.
         - Gefakte Links oder Links mit Rechtschreibfehlern nicht folgen.
     - Allgemein
         - Vorsicht bei Onlinekäufen - Betrugsversuche
         - Regelmäßige Überprüfung der Kreditkarten und Konten auf verdächtige Aktivitäten.
-
+        - Wie teilt der User Dateien für andere? - Speichergeräte z.B angreifbar 
 ## Funktionen des Chatbots
 
 Um eine optimale Nutzererfahrung zu gewährleisten, wird mit dem Nutzer gemeinsam eine Liste abgearbeitet.
