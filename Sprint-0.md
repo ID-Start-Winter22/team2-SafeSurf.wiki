@@ -13,9 +13,9 @@ Dabei kamen wir auf diese groben Oberpunkte sogenannte "Use-Cases":
         - Sind persönliche Daten enthalten? (Geburtstage oder Namen)
         - einzigartig und keine doppelte Verwendung?
     - Verbindung zu Webseiten
-            - Ist die Verbindung verschlüsselt?
-            - Sind die Browser-Datenschutzeinstellungen richtig eingestellt?
-            - Cookie Einstellungen.
+        - Ist die Verbindung verschlüsselt?
+        - Sind die Browser-Datenschutzeinstellungen richtig eingestellt?
+        - Cookie Einstellungen.
     - Ist dem Nutzer bewusst, dass manche Inhalte im Netz bleiben, obwohl man diese "löscht".
         - Sicherheitseinstellungen bei Social Media. Wer hat Zugriff auf private Informationen?
     - Programme
