@@ -11,17 +11,26 @@ Dabei kamen wir auf diese groben Oberpunkte sogenannte "Use-Cases":
         - Enthalten diese Sonderzeichen?
         - Gibt es verschiedene Passwörter. (-> Nicht überall das gleiche Passwort)
         - Sind persönliche Daten enthalten? (Geburtstage oder Namen)
+        - einzigartig und keine doppelte Verwendung?
     - Verbindung zu Webseiten
-    
-    - Ist die Verbindung verschlüsselt?
-    - Sind die Browser-Datenschutzeinstellungen richtig eingestellt?
-    - Cookie Einstellungen.
+            - Ist die Verbindung verschlüsselt?
+            - Sind die Browser-Datenschutzeinstellungen richtig eingestellt?
+            - Cookie Einstellungen.
     - Ist dem Nutzer bewusst, dass manche Inhalte im Netz bleiben, obwohl man diese "löscht".
-    
+        - Sicherheitseinstellungen bei Social Media. Wer hat Zugriff auf private Informationen?
+    - Programme
+        - Prüfst du Programme und Treiber Regelmäßig auf Updates? (inkl. Virenscanner)
+        - Nur zertifizierte Programme ausführen. (z.B wenn der Entwickler nicht zertifiziert ist kommt eine Meldung)
     - Dateien
         - Wie geht der User mit heruntergeladenen Dateien um?
         - Werden diese auf Viren überprüft?
-        - Wie teilt der User Dateien für andere?
+        - Wie teilt der User Dateien für andere? - Speichergeräte z.B angreifbar 
+    - Verbindung zum Internet
+        - Nutzung eines VPNs in öffentliche WiFi Netzwerken.
+        - Gefakte Links oder Links mit Rechtschreibfehlern nicht folgen.
+    - Allgemein
+        - Vorsicht bei Onlinekäufen - Betrugsversuche
+        - Regelmäßige Überprüfung der Kreditkarten und Konten auf verdächtige Aktivitäten.
 
 ## Funktionen des Chatbots
 
