@@ -11,7 +11,6 @@ Dabei kamen wir auf diese groben Oberpunkte sogenannte "Use-Cases":
         - Enthalten diese Sonderzeichen?
         - Gibt es verschiedene Passwörter. (-> Nicht überall das gleiche Passwort)
         - Sind persönliche Daten enthalten? (Geburtstage oder Namen)
-        - einzigartig und keine doppelte Verwendung?
     - Verbindung zu Webseiten
         - Ist die Verbindung verschlüsselt?
         - Sind die Browser-Datenschutzeinstellungen richtig eingestellt?
