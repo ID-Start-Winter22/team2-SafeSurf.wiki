@@ -18,3 +18,6 @@ Tracker nötig damit die Checkliste Session unabhängig läuft und mehr als ein 
 
 ### #21 SPrint 1 Design
 Lösung dazu auf Miro und im PDF
+
+### #23 Regex immer noch Fehlerhaft
+Zusammen mit einer "Fachkraft" gelöst und verbessert
