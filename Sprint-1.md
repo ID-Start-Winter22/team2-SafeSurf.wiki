@@ -14,3 +14,6 @@ API nach mehrfachen Fehlern und 2h arbeit von Niels und Basti zum laufen gebrach
 
 ### #20 Tracker einbauen
 Tracker nötig damit die Checkliste Session unabhängig läuft und mehr als ein Nutzer möglich sind. (Evtl. auch nützlich für andere Teams)
+
+### #21 SPrint 1 Design
+Lösung dazu auf Miro und im PDF
