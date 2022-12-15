@@ -10,8 +10,8 @@
 	- [Entwicklung des Prototypen](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-0)
 		- [Installation und Start](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Installation)
 
-	## Sprint 0
-	- [Konzeptplanung](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-0#Konzeptplanung)
+	## Sprint 1
+	- [Issues](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-1#issues)
 
 	
 
