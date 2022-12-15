@@ -8,3 +8,6 @@ Regex angepasst und so geschrieben das valid mails eingeben werden können
 
 ### #18 Checkliste implementieren
 Checkliste mit Inhalt und liks zu den jeweiligen Blogs implementiert.
+
+### #19 Have i been pawned API
+API nach mehrfachen Fehlern und 2h arbeit von Niels und Basti zum laufen gebracht. Fehler: Ausgabe als Text, obwohl es eigentlich ein.
