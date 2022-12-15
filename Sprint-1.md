@@ -21,3 +21,6 @@ Lösung dazu auf Miro und im PDF
 
 ### #23 Regex immer noch Fehlerhaft
 Zusammen mit einer "Fachkraft" gelöst und verbessert
+
+## Design
+[Design Sprint 1.pdf](https://github.com/ID-Start-Winter22/team2-SafeSurf/files/10241195/pdf.sprint.1.pdf)
