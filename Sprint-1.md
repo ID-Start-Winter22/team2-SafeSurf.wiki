@@ -11,3 +11,6 @@ Checkliste mit Inhalt und liks zu den jeweiligen Blogs implementiert.
 
 ### #19 Have i been pawned API
 API nach mehrfachen Fehlern und 2h arbeit von Niels und Basti zum laufen gebracht. Fehler: Ausgabe als Text, obwohl es eigentlich ein dictonary sein müsste.
+
+### #20 Tracker einbauen
+Tracker nötig damit die Checkliste Session unabhängig läuft und mehr als ein Nutzer möglich sind. (Evtl. auch nützlich für andere Teams)
