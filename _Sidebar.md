@@ -11,7 +11,7 @@
 		- [Installation und Start](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Installation)
 
 	## Sprint 1
-        -[Dokumentation]
+        - [Dokumentation](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-1)
 
 	
 
