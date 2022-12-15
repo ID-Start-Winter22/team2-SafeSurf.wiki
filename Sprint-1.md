@@ -4,10 +4,10 @@
 Informationen sammeln von anderen Seiten wie heise.de und bsi.bund.de und dann in eigenen Artikeln formuliert. Auf der Webseite banifli.de die Blog posts veröffentlicht. In den Chatbot auf Anfrage nach ausführen der Frage der Checkliste implementiert.
 
 ### #17 Regex Bug
-Regex angepasst und so geschrieben das valid mails eingeben werden können
+Regex angepasst und so geschrieben das valid mails eingeben werden können.
 
 ### #18 Checkliste implementieren
 Checkliste mit Inhalt und liks zu den jeweiligen Blogs implementiert.
 
 ### #19 Have i been pawned API
-API nach mehrfachen Fehlern und 2h arbeit von Niels und Basti zum laufen gebracht. Fehler: Ausgabe als Text, obwohl es eigentlich ein.
+API nach mehrfachen Fehlern und 2h arbeit von Niels und Basti zum laufen gebracht. Fehler: Ausgabe als Text, obwohl es eigentlich ein dictonary sein müsste.
