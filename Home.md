@@ -1,4 +1,4 @@
-<img src="http://banifli.de/images/bannerneu.jpg" alt="Banifli Banner" width="100%" height="auto" class="jop-noMdConv">
+<img https://cloud.wiesty.de/index.php/s/Mi7Sf8k8fyBM26W?dir=undefined&path=%2FGITHUB%2FSPRINT1&openfile=48954">
 
 <h1 align="center">SafeSurf Chatbot</h3>
 
