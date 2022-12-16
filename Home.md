@@ -1,4 +1,4 @@
-<img src="https://banifli.de/images/bannerneu.jpg" alt="Logo" width="100%" height="auto">
+<img src="https://banifli.de/images/bannersprint1.jpg" alt="Readme Banner" width="100%" height="auto">
 
 <h1 align="center">SafeSurf Chatbot</h3>
 
