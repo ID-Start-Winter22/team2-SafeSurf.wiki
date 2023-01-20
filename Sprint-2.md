@@ -30,5 +30,11 @@
 ### #32 Wiki Sprint 2 Milestone fertig
 - Wikieintrag zu Milestone Sprint 2 fertg d.h. Issues dokumentiert
 
+### #33 Tag 'Sprint 2' für Abgabe erstellt
+- wurde bereits vor opening des issues erstellt, kleines missverständnis
+
+### #34 Deployment Chatbot
+- safesurf auf banifli.de deployed
+
 ## Design
 [Design Sprint 2.pdf]
