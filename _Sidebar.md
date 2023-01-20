@@ -12,8 +12,11 @@
 
 	## Sprint 1
 	- [Issues](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-1#issues)
-        - [Design](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-1#design)
+    - [Design](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-1#design)
 
+	## Sprint 2
+	- [Issues](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-2#issues)
+    - [Design](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-2#design)
 
 	
 
