@@ -41,7 +41,7 @@ Das Storyboard inkl. User Research gibt es interaktiv auf dem [Miro Board](https
 
 ## Design
 
-Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkennungswert, weshalb wir vefschiedene Logos entwarfen.
+Auch das Design war wichtig für unseren Bot. Unser Bot braucht ein Wiedererkennungswert, weshalb wir verschiedene Logos entwarfen.
 Unseren ersten finalen Logoentwurf haben wir schließlich doch wieder verworfen um einer noch besseren Idee Platz zu machen.
 Das neue Logo stellt die Weltkugel in einer abstrahierten Version dar. In Kombination mit den breiten- und längengradähnlichen Designelementen um den Globus wird die vernetze, digitalisierte Welt des Internets symbolisiert. Das Hinzufügen von zwei simplen, ovalen Augen, schafft einen entsprechenden Kontrast gegenüber der runden Erdkugel, welche das Logo lebendig wirken lässt. Das Logo sollte also sofort klar erkennbar für den Nutzer sein und auf das Thema "Internetumgang" hinweisen und gleichzeitig durchblicken lassen, dass er einen digitalen Ansprechpartner für den Nutzer sein kann. Auch sollte es gut mit dem Namen "Safesurf" harmonieren. Insgesamt sind wir sehr zufrieden mit dem visuellen Erscheinungsbild unseres Internetbuddys.
 Die Logos kann man in unserem Cloud Folder ansehen. [Logo Beispiele](https://cloud.wiesty.de/index.php/s/LEp8x8ppzeR5Mr6)
