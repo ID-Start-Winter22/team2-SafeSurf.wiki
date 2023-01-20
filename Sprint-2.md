@@ -42,5 +42,8 @@
 ### #36 Logobeschreibung im Wiki und aktualisiert und Logo in der Botumgebung aktualisiert
 - Wir haben uns ja doch noch für ein anderes Logo entschieden. Deshalb wurde die Logobeschreibung im Wikibereich Design angepasst und für das Bottesting wurde das neue Logo noch in die Chatumgebung werden.
 
+### #37 Erklärungen hinzugefügt
+- Dank dem Research, wissen wir jetzt, dass User Erklärungen brauchen und haben sie deshalb hinzugefügt. 
+
 ## Design
 [Design Sprint 2.pdf]
