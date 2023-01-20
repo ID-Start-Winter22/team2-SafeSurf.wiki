@@ -45,6 +45,9 @@
 ### #37 Erklärungen hinzugefügt
 - Dank dem Research, wissen wir jetzt, dass User Erklärungen brauchen und haben sie deshalb hinzugefügt. 
 
+### #38 Reflexion User Testing
+Die Ergebnisse des User Testings reflektierend im Wiki zusammengefasst
+
 ## Reflexion des Chatbot Testing 
 
 
