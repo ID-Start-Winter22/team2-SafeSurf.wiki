@@ -17,6 +17,7 @@
 	## Sprint 2
 	- [Issues](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-2#issues)
     - [Design](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-2#design)
+- [Reflexion](https://github.com/ID-Start-Winter22/team2-SafeSurf/wiki/Sprint-2#reflexion-des-chatbot-testing)
 
 	
 
