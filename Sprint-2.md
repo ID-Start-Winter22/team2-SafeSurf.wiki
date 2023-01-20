@@ -33,8 +33,11 @@
 ### #33 Tag 'Sprint 2' für Abgabe erstellt
 - wurde bereits vor opening des issues erstellt, kleines missverständnis
 
-### #34 Deployment Chatbot
+### #34 Deployment Chatbot erledigt
 - safesurf auf banifli.de deployed
+
+### #35 Beleidigungen Fallback hinzugefügt
+- der chatbot reagiert nun auf beleidigungen 
 
 ## Design
 [Design Sprint 2.pdf]
