@@ -49,7 +49,10 @@
 Die Ergebnisse des User Testings reflektierend im Wiki zusammengefasst
 
 ## Reflexion des Chatbot Testing 
-
+Für unser Chatbot-Testing haben sich drei Testpersonen zu Verfügung gestellt. 
+Folgende Erkenntnisse konnten wir insgesamt gewinnen:
+Der Bot ist grundsätzlich einfach zu bedienen, nachdem man die erste Hürde, nämlich die Notwendigkeit, erst selbst eine Nachricht zu schreiben, bevor der Bot aktiv wird und mit der Abarbeitung der Checkliste beginnt, gemeistert hat.
+Die Informationen, die Safesurf bereitstellt, konnten den Nutzern quantitativ und qualitativ weiterhelfen. Umfang und Ausführlichkeit der Blogposts wurden lobend hervorgehoben. Die Funktion des Email-Checks war für die Testpersonen einfach verständlich und ein besonderes Feature, da es selten anderswo verfügbar sei. Jedoch fehle noch die Erklärung zur Aktivierung der Funktion. Das Feature funktioniere einwandfrei und liefere eine schnelle Performance. Es trat jedoch Verwirrung bezüglich der Angabe der Konten auf. Beim Testing des Passwort-Checkers war zu beobachten, dass es aufgrund der Ausführlichen Beschreibung der Funktion keine Verständnisprobleme für die User gab. 
 
 
 ## Design
