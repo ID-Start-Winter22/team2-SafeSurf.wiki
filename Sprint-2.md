@@ -2,6 +2,7 @@
 ### #25 Sprint 2 Concept
 
 ### #26 Tracker Index Bug
+Kleinen Index Bug bei den Tracker Rules in den custom actions behoben
 
 ### #27 Email Check Fehler
 
