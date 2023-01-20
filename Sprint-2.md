@@ -45,5 +45,9 @@
 ### #37 Erklärungen hinzugefügt
 - Dank dem Research, wissen wir jetzt, dass User Erklärungen brauchen und haben sie deshalb hinzugefügt. 
 
+## Reflexion des Chatbot Testing 
+
+
+
 ## Design
 [Design Sprint 2.pdf]
