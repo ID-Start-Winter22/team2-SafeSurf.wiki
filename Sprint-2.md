@@ -39,5 +39,8 @@
 ### #35 Beleidigungen Fallback hinzugefügt
 - der chatbot reagiert nun auf beleidigungen 
 
+### #36 Logobeschreibung im Wiki und aktualisiert und Logo in der Botumgebung aktualisiert
+- Wir haben uns ja doch noch für ein anderes Logo entschieden. Deshalb wurde die Logobeschreibung im Wikibereich Design angepasst und für das Bottesting wurde das neue Logo noch in die Chatumgebung werden.
+
 ## Design
 [Design Sprint 2.pdf]
