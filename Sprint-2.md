@@ -1,5 +1,8 @@
 ## Issues
 ### #25 Sprint 2 Concept
+- Passwort Checker implementiert
+- Front-End Chat bot ui fertiggestellt
+- Index Bug see Issues gefixt
 
 ### #26 Tracker Index Bug
 Kleinen Index Bug bei den Tracker Rules in den custom actions behoben
