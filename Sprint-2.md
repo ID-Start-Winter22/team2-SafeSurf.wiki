@@ -57,3 +57,4 @@ Die Informationen, die Safesurf bereitstellt, konnten den Nutzern quantitativ un
 
 ## Design
 [[Design Sprint 2.pdf]](https://github.com/ID-Start-Winter22/team2-SafeSurf/blob/main/.github/SPRINT%202/Design_Sprint_2.pdf)
+[[Abschlusspräsentation.pdf]](https://github.com/ID-Start-Winter22/team2-SafeSurf/blob/main/.github/SPRINT%202/Semesterarbeit.pdf)
